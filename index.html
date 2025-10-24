@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entrega II – CSS3 | Home</title>
+  
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/forms.css">
+  <link rel="stylesheet" href="assets/css/utilities.css">
+  <script defer src="assets/js/app.js"></script>
+
+</head>
+<body class="theme-default">
+<header class="site-header container">
+  <div class="brand">
+    <button class="btn-icon only-mobile" aria-label="Abrir menu" id="btnHamburger">☰</button>
+    <a href="index.html" class="logo">CSS3<span>Lab</span></a>
+  </div>
+  <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
+    <ul class="menu">
+      <li><a href="index.html" class="is-active">Home</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Componentes</a>
+        <ul class="dropdown">
+          <li><a href="projetos.html">Cards & Projetos</a></li>
+          <li><a href="ui.html">UI Kit</a></li>
+        </ul>
+      </li>
+      <li><a href="form.html">Formulários</a></li>
+      <li><a href="acessibilidade.html">Acessibilidade</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container grid-12 gap-lg">
+  <section class="hero col-span-12">
+    <h1>Entrega II – <span class="text-primary">Estilização</span> e <span class="text-secondary">Leiautes</span></h1>
+    <p class="lead">Interface moderna, responsiva e acessível usando CSS Grid, Flexbox e um Design System coeso.</p>
+    <div class="actions">
+      <a href="projetos.html" class="btn btn-primary">Ver projetos</a>
+      <button class="btn btn-outline" data-open-modal="#demoModal">Abrir modal</button>
+      <button class="btn" id="btnToast">Mostrar toast</button>
+    </div>
+  </section>
+
+  <section class="col-span-12 md:col-span-8">
+    <h2>Grid responsivo de 12 colunas</h2>
+    <div class="grid-12 gap-md demo-grid">
+      <div class="card col-span-12 sm:col-span-6 lg:col-span-3">
+        <div class="card-body">
+          <span class="badge badge-info">Grid</span>
+          <h3>12 colunas</h3>
+          <p>Estrutura base do site usa CSS Grid para organizar as áreas e cartões.</p>
+        </div>
+      </div>
+      <div class="card col-span-12 sm:col-span-6 lg:col-span-3">
+        <div class="card-body">
+          <span class="badge badge-success">Flex</span>
+          <h3>Flexbox</h3>
+          <p>Alinhamento e distribuição interna de componentes e itens interativos.</p>
+        </div>
+      </div>
+      <div class="card col-span-12 sm:col-span-6 lg:col-span-3">
+        <div class="card-body">
+          <span class="badge badge-warning">Tokens</span>
+          <h3>Design System</h3>
+          <p>Paleta, tipografia e espaçamento consistentes via variáveis CSS.</p>
+        </div>
+      </div>
+      <div class="card col-span-12 sm:col-span-6 lg:col-span-3">
+        <div class="card-body">
+          <span class="badge">A11y</span>
+          <h3>Acessibilidade</h3>
+          <p>Contrast checker, estados de foco e navegação por teclado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="col-span-12 md:col-span-4">
+    <div class="card">
+      <div class="card-body">
+        <h3>Alertas</h3>
+        <div class="alert alert-info">Este é um alerta informativo.</div>
+        <div class="alert alert-success">Ação concluída com sucesso.</div>
+        <div class="alert alert-warning">Atenção: verifique os dados.</div>
+        <div class="alert alert-danger">Erro: algo não saiu como esperado.</div>
+      </div>
+    </div>
+    <div class="card mt-md">
+      <div class="card-body">
+        <h3>Tags</h3>
+        <div class="tags">
+          <span class="tag">CSS</span>
+          <span class="tag">Grid</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">Acessibilidade</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer container">
+  <p>© 2025 – Entrega II CSS3 • <a href="#" id="openCredits">Créditos</a></p>
+</footer>
+
+<div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-content" role="document">
+    <button class="btn-icon modal-close" data-close-modal aria-label="Fechar">✕</button>
+    <h3>Exemplo de Modal</h3>
+    <p>Este modal demonstra o componente de feedback solicitado na atividade.</p>
+    <button class="btn btn-primary" data-close-modal>Entendido</button>
+  </div>
+</div>
+
+<div class="toast-container" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

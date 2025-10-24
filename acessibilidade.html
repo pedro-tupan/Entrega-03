@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acessibilidade</title>
+  
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/forms.css">
+  <link rel="stylesheet" href="assets/css/utilities.css">
+  <script defer src="assets/js/app.js"></script>
+
+</head>
+<body class="theme-default">
+<header class="site-header container">
+  <div class="brand">
+    <button class="btn-icon only-mobile" aria-label="Abrir menu" id="btnHamburger">☰</button>
+    <a href="index.html" class="logo">CSS3<span>Lab</span></a>
+  </div>
+  <nav class="site-nav" id="siteNav">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="dropdown-toggle">Componentes</a>
+        <ul class="dropdown">
+          <li><a href="projetos.html">Cards & Projetos</a></li>
+          <li><a href="ui.html">UI Kit</a></li>
+        </ul>
+      </li>
+      <li><a href="form.html">Formulários</a></li>
+      <li><a href="acessibilidade.html" class="is-active">Acessibilidade</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Boas práticas</h1>
+  <ul>
+    <li>Contraste mínimo 4.5:1 para texto normal.</li>
+    <li>Indicação visível de foco para navegação por teclado.</li>
+    <li>Textos alternativos em imagens ilustrativas.</li>
+    <li>Áreas clicáveis suficientemente grandes (alvos de 44px).</li>
+    <li>Landmarks semânticas: &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;footer&gt;.</li>
+  </ul>
+</main>
+
+<footer class="site-footer container">
+  <p>© 2025 – Entrega II CSS3</p>
+</footer>
+</body>
+</html>
